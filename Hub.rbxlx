@@ -2,19 +2,19 @@
 <roblox version="4">
   <External>null</External>
   <External>nil</External>
-  <Item class="Workspace">
+  <Item class="Workspace" referent="RBX0">
     <Properties>
       <string name="Name">Workspace</string>
     </Properties>
-    <Item class="Model">
+    <Item class="Model" referent="RBX1">
       <Properties>
         <string name="Name">Hub</string>
       </Properties>
-      <Item class="Folder">
+      <Item class="Folder" referent="RBX2">
         <Properties>
           <string name="Name">Island</string>
         </Properties>
-        <Item class="Part">
+        <Item class="Part" referent="RBX3">
           <Properties>
             <string name="Name">Foundation</string>
             <bool name="Anchored">true</bool>
@@ -47,7 +47,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX4">
           <Properties>
             <string name="Name">EdgeStripe</string>
             <bool name="Anchored">true</bool>
@@ -80,7 +80,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX5">
           <Properties>
             <string name="Name">Deck</string>
             <bool name="Anchored">true</bool>
@@ -114,11 +114,11 @@
           </Properties>
         </Item>
       </Item>
-      <Item class="Folder">
+      <Item class="Folder" referent="RBX6">
         <Properties>
           <string name="Name">Walkways</string>
         </Properties>
-        <Item class="Part">
+        <Item class="Part" referent="RBX7">
           <Properties>
             <string name="Name">MainWalk</string>
             <bool name="Anchored">true</bool>
@@ -151,7 +151,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX8">
           <Properties>
             <string name="Name">LaneStripe</string>
             <bool name="Anchored">true</bool>
@@ -184,7 +184,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX9">
           <Properties>
             <string name="Name">LaneStripe</string>
             <bool name="Anchored">true</bool>
@@ -217,7 +217,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX10">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -250,7 +250,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX11">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -283,7 +283,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX12">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -316,7 +316,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX13">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -349,7 +349,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX14">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -382,7 +382,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX15">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -415,7 +415,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX16">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -448,7 +448,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX17">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -481,7 +481,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX18">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -514,7 +514,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX19">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -547,7 +547,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX20">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -580,7 +580,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX21">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -613,7 +613,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX22">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -646,7 +646,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX23">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -679,7 +679,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX24">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -712,7 +712,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX25">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -745,7 +745,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX26">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -778,7 +778,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX27">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -811,7 +811,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX28">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -844,7 +844,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX29">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -877,7 +877,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX30">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -910,7 +910,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX31">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -943,7 +943,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX32">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -976,7 +976,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX33">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1009,7 +1009,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX34">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1042,7 +1042,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX35">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1075,7 +1075,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX36">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1108,7 +1108,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX37">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1141,7 +1141,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX38">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1174,7 +1174,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX39">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1207,7 +1207,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX40">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1240,7 +1240,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX41">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1273,7 +1273,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX42">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1306,7 +1306,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX43">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1339,7 +1339,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX44">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1372,7 +1372,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX45">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1405,7 +1405,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX46">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1438,7 +1438,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX47">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1471,7 +1471,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX48">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1504,7 +1504,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX49">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1537,7 +1537,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX50">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1570,7 +1570,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX51">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1603,7 +1603,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX52">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1636,7 +1636,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX53">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1669,7 +1669,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX54">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1702,7 +1702,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX55">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1735,7 +1735,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX56">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1768,7 +1768,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX57">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1801,7 +1801,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX58">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1834,7 +1834,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX59">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1867,7 +1867,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX60">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1900,7 +1900,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX61">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1933,7 +1933,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX62">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1966,7 +1966,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX63">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -1999,7 +1999,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX64">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2032,7 +2032,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX65">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2065,7 +2065,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX66">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2098,7 +2098,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX67">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2131,7 +2131,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX68">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2164,7 +2164,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX69">
           <Properties>
             <string name="Name">LaneMarker</string>
             <bool name="Anchored">true</bool>
@@ -2197,7 +2197,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX70">
           <Properties>
             <string name="Name">CentralPlaza</string>
             <bool name="Anchored">true</bool>
@@ -2231,11 +2231,11 @@
           </Properties>
         </Item>
       </Item>
-      <Item class="Folder">
+      <Item class="Folder" referent="RBX72">
         <Properties>
           <string name="Name">Gateway</string>
         </Properties>
-        <Item class="Part">
+        <Item class="Part" referent="RBX73">
           <Properties>
             <string name="Name">Foot</string>
             <bool name="Anchored">true</bool>
@@ -2268,7 +2268,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX74">
           <Properties>
             <string name="Name">Column</string>
             <bool name="Anchored">true</bool>
@@ -2301,7 +2301,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX75">
           <Properties>
             <string name="Name">Cap</string>
             <bool name="Anchored">true</bool>
@@ -2334,7 +2334,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX76">
           <Properties>
             <string name="Name">Foot</string>
             <bool name="Anchored">true</bool>
@@ -2367,7 +2367,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX77">
           <Properties>
             <string name="Name">Column</string>
             <bool name="Anchored">true</bool>
@@ -2400,7 +2400,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX78">
           <Properties>
             <string name="Name">Cap</string>
             <bool name="Anchored">true</bool>
@@ -2433,7 +2433,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX79">
           <Properties>
             <string name="Name">Beam</string>
             <bool name="Anchored">true</bool>
@@ -2466,7 +2466,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX80">
           <Properties>
             <string name="Name">HubTitle</string>
             <bool name="Anchored">true</bool>
@@ -2498,14 +2498,14 @@
               <B>0.32941176470588235</B>
             </Color3>
           </Properties>
-          <Item class="SurfaceGui">
+          <Item class="SurfaceGui" referent="RBX81">
             <Properties>
               <string name="Name">Face</string>
               <token name="Face">5</token>
               <token name="SizingMode">1</token>
               <float name="PixelsPerStud">45</float>
             </Properties>
-            <Item class="TextLabel">
+            <Item class="TextLabel" referent="RBX82">
               <Properties>
                 <string name="Name">Label</string>
                 <string name="Text">HUB</string>
@@ -2533,7 +2533,7 @@
             </Item>
           </Item>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX83">
           <Properties>
             <string name="Name">Foot</string>
             <bool name="Anchored">true</bool>
@@ -2566,7 +2566,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX84">
           <Properties>
             <string name="Name">Column</string>
             <bool name="Anchored">true</bool>
@@ -2599,7 +2599,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX85">
           <Properties>
             <string name="Name">Cap</string>
             <bool name="Anchored">true</bool>
@@ -2632,7 +2632,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX86">
           <Properties>
             <string name="Name">Foot</string>
             <bool name="Anchored">true</bool>
@@ -2665,7 +2665,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX87">
           <Properties>
             <string name="Name">Column</string>
             <bool name="Anchored">true</bool>
@@ -2698,7 +2698,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX88">
           <Properties>
             <string name="Name">Cap</string>
             <bool name="Anchored">true</bool>
@@ -2731,7 +2731,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX89">
           <Properties>
             <string name="Name">Beam</string>
             <bool name="Anchored">true</bool>
@@ -2764,7 +2764,7 @@
             </Color3>
           </Properties>
         </Item>
-        <Item class="Part">
+        <Item class="Part" referent="RBX90">
           <Properties>
             <string name="Name">HubTitle</string>
             <bool name="Anchored">true</bool>
@@ -2796,14 +2796,14 @@
               <B>0.32941176470588235</B>
             </Color3>
           </Properties>
-          <Item class="SurfaceGui">
+          <Item class="SurfaceGui" referent="RBX91">
             <Properties>
               <string name="Name">Face</string>
               <token name="Face">5</token>
               <token name="SizingMode">1</token>
               <float name="PixelsPerStud">45</float>
             </Properties>
-            <Item class="TextLabel">
+            <Item class="TextLabel" referent="RBX92">
               <Properties>
                 <string name="Name">Label</string>
                 <string name="Text">HUB</string>
@@ -2832,15 +2832,15 @@
           </Item>
         </Item>
       </Item>
-      <Item class="Folder">
+      <Item class="Folder" referent="RBX93">
         <Properties>
           <string name="Name">Plots</string>
         </Properties>
-        <Item class="Model">
+        <Item class="Model" referent="RBX94">
           <Properties>
             <string name="Name">Plot01</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX95">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -2873,7 +2873,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX96">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -2906,7 +2906,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX97">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -2939,7 +2939,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX98">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -2972,7 +2972,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX99">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -3005,7 +3005,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX100">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -3038,7 +3038,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX101">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -3071,7 +3071,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX102">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3104,7 +3104,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX103">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3137,7 +3137,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX104">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3170,7 +3170,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX105">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3203,7 +3203,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX106">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -3236,7 +3236,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX107">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -3268,14 +3268,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX108">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX109">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 01</string>
@@ -3303,7 +3303,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX110">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -3337,11 +3337,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX111">
           <Properties>
             <string name="Name">Plot02</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX112">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -3374,7 +3374,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX113">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -3407,7 +3407,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX114">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -3440,7 +3440,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX115">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -3473,7 +3473,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX116">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -3506,7 +3506,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX117">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -3539,7 +3539,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX118">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -3572,7 +3572,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX119">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3605,7 +3605,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX120">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3638,7 +3638,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX121">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3671,7 +3671,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX122">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -3704,7 +3704,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX123">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -3737,7 +3737,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX124">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -3769,14 +3769,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX125">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX126">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 02</string>
@@ -3804,7 +3804,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX127">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -3838,11 +3838,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX128">
           <Properties>
             <string name="Name">Plot03</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX129">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -3875,7 +3875,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX130">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -3908,7 +3908,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX131">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -3941,7 +3941,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX132">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -3974,7 +3974,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX133">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -4007,7 +4007,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX134">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -4040,7 +4040,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX135">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -4073,7 +4073,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX136">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4106,7 +4106,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX137">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4139,7 +4139,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX138">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4172,7 +4172,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX139">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4205,7 +4205,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX140">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -4238,7 +4238,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX141">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -4270,14 +4270,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX142">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX143">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 03</string>
@@ -4305,7 +4305,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX144">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -4339,11 +4339,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX145">
           <Properties>
             <string name="Name">Plot04</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX146">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -4376,7 +4376,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX147">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -4409,7 +4409,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX148">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -4442,7 +4442,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX149">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -4475,7 +4475,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX150">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -4508,7 +4508,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX151">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -4541,7 +4541,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX152">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -4574,7 +4574,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX153">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4607,7 +4607,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX154">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4640,7 +4640,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX155">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4673,7 +4673,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX156">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -4706,7 +4706,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX157">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -4739,7 +4739,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX158">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -4771,14 +4771,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX159">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX160">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 04</string>
@@ -4806,7 +4806,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX161">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -4840,11 +4840,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX162">
           <Properties>
             <string name="Name">Plot05</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX163">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -4877,7 +4877,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX164">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -4910,7 +4910,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX165">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -4943,7 +4943,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX166">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -4976,7 +4976,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX167">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -5009,7 +5009,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX168">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -5042,7 +5042,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX169">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -5075,7 +5075,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX170">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5108,7 +5108,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX171">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5141,7 +5141,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX172">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5174,7 +5174,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX173">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5207,7 +5207,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX174">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -5240,7 +5240,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX175">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -5272,14 +5272,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX176">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX177">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 05</string>
@@ -5307,7 +5307,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX178">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -5341,11 +5341,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX179">
           <Properties>
             <string name="Name">Plot06</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX180">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -5378,7 +5378,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX181">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -5411,7 +5411,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX182">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -5444,7 +5444,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX183">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -5477,7 +5477,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX184">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -5510,7 +5510,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX185">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -5543,7 +5543,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX186">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -5576,7 +5576,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX187">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5609,7 +5609,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX188">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5642,7 +5642,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX189">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5675,7 +5675,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX190">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -5708,7 +5708,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX191">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -5741,7 +5741,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX192">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -5773,14 +5773,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX193">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX194">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 06</string>
@@ -5808,7 +5808,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX195">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -5842,11 +5842,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX196">
           <Properties>
             <string name="Name">Plot07</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX197">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -5879,7 +5879,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX198">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -5912,7 +5912,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX199">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -5945,7 +5945,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX200">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -5978,7 +5978,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX201">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -6011,7 +6011,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX202">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -6044,7 +6044,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX203">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -6077,7 +6077,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX204">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6110,7 +6110,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX205">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6143,7 +6143,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX206">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6176,7 +6176,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX207">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6209,7 +6209,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX208">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -6242,7 +6242,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX209">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -6274,14 +6274,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX210">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX211">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 07</string>
@@ -6309,7 +6309,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX212">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -6343,11 +6343,11 @@
             </Properties>
           </Item>
         </Item>
-        <Item class="Model">
+        <Item class="Model" referent="RBX213">
           <Properties>
             <string name="Name">Plot08</string>
           </Properties>
-          <Item class="Part">
+          <Item class="Part" referent="RBX214">
             <Properties>
               <string name="Name">Base</string>
               <bool name="Anchored">true</bool>
@@ -6380,7 +6380,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX215">
             <Properties>
               <string name="Name">BuildFloor</string>
               <bool name="Anchored">true</bool>
@@ -6413,7 +6413,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX216">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -6446,7 +6446,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX217">
             <Properties>
               <string name="Name">Border</string>
               <bool name="Anchored">true</bool>
@@ -6479,7 +6479,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX218">
             <Properties>
               <string name="Name">OuterBorder</string>
               <bool name="Anchored">true</bool>
@@ -6512,7 +6512,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX219">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -6545,7 +6545,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX220">
             <Properties>
               <string name="Name">EntranceBorder</string>
               <bool name="Anchored">true</bool>
@@ -6578,7 +6578,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX221">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6611,7 +6611,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX222">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6644,7 +6644,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX223">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6677,7 +6677,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX224">
             <Properties>
               <string name="Name">CornerPost</string>
               <bool name="Anchored">true</bool>
@@ -6710,7 +6710,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX225">
             <Properties>
               <string name="Name">SignPost</string>
               <bool name="Anchored">true</bool>
@@ -6743,7 +6743,7 @@
               </Color3>
             </Properties>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX226">
             <Properties>
               <string name="Name">OwnerSign</string>
               <bool name="Anchored">true</bool>
@@ -6775,14 +6775,14 @@
                 <B>0.32941176470588235</B>
               </Color3>
             </Properties>
-            <Item class="SurfaceGui">
+            <Item class="SurfaceGui" referent="RBX227">
               <Properties>
                 <string name="Name">Face</string>
                 <token name="Face">5</token>
                 <token name="SizingMode">1</token>
                 <float name="PixelsPerStud">45</float>
               </Properties>
-              <Item class="TextLabel">
+              <Item class="TextLabel" referent="RBX228">
                 <Properties>
                   <string name="Name">Label</string>
                   <string name="Text">PLOT 08</string>
@@ -6810,7 +6810,7 @@
               </Item>
             </Item>
           </Item>
-          <Item class="Part">
+          <Item class="Part" referent="RBX229">
             <Properties>
               <string name="Name">Access</string>
               <bool name="Anchored">true</bool>
@@ -6846,7 +6846,7 @@
         </Item>
       </Item>
     </Item>
-    <Item class="SpawnLocation">
+    <Item class="SpawnLocation" referent="RBX71">
       <Properties>
         <string name="Name">HubSpawn</string>
         <bool name="Anchored">true</bool>
@@ -6883,7 +6883,7 @@
       </Properties>
     </Item>
   </Item>
-  <Item class="Lighting">
+  <Item class="Lighting" referent="RBX230">
     <Properties>
       <string name="Name">Lighting</string>
       <Color3 name="Ambient">
@@ -6897,14 +6897,14 @@
         <B>0.9176470588235294</B>
       </Color3>
       <float name="Brightness">2</float>
-      <float name="ClockTime">14</float>
+      <string name="TimeOfDay">14:00:00</string>
     </Properties>
   </Item>
-  <Item class="ServerScriptService">
+  <Item class="ServerScriptService" referent="RBX231">
     <Properties>
       <string name="Name">ServerScriptService</string>
     </Properties>
-    <Item class="Script">
+    <Item class="Script" referent="RBX232">
       <Properties>
         <string name="Name">PlotService</string>
         <ProtectedString name="Source">-- Assign one available plot per player. Ownership lasts for this server session.

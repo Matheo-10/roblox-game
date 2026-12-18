@@ -2,14 +2,16 @@
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import math
+from itertools import count
 
 ROOT = Path(__file__).resolve().parents[1]
 place = ET.Element("roblox", {"version": "4"})
 ET.SubElement(place, "External").text = "null"
 ET.SubElement(place, "External").text = "nil"
+referents = count()
 
 def item(parent, cls, name):
-    node = ET.SubElement(parent, "Item", {"class": cls})
+    node = ET.SubElement(parent, "Item", {"class": cls, "referent": f"RBX{next(referents)}"})
     props = ET.SubElement(node, "Properties")
     prop(props, "string", "Name", name)
     return node, props
@@ -120,7 +122,7 @@ lighting, lp = item(place,"Lighting","Lighting")
 color(lp,"Ambient","8B9CC0")
 color(lp,"OutdoorAmbient","B6C7EA")
 prop(lp,"float","Brightness",2)
-prop(lp,"float","ClockTime",14)
+prop(lp,"string","TimeOfDay","14:00:00")
 server, _ = item(place,"ServerScriptService","ServerScriptService")
 script, sc = item(server,"Script","PlotService")
 prop(sc,"ProtectedString","Source",(ROOT/"src"/"PlotService.server.lua").read_text(encoding="utf-8"))
